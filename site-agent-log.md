@@ -26,3 +26,8 @@
 - Added an allowlisted static build with `dist/` as public output. All 50 gallery/event photo files, including unused legacy variants, remain in source for safe migration but are excluded from that output. The four public image assets are the founder portrait and three promotional/sponsor flyers.
 - Updated maintenance instructions to prevent automatic republication of private photographs.
 - This is containment only: managed account authentication, owner approval/revocation, private storage migration and historical-public-copy remediation are pending. Deployment and production validation are performed separately by the primary agent.
+
+
+## 2026-12-18 — Restore public gallery access for MVP review
+
+Mou asked to reopen photos on both websites for Databricks MVP review through January 15, 2027. Restore the original public event photographs, recaps and image links. Private account and storage work is suspended. The gallery.html link also returns visitors to the public photos and recaps page.
