@@ -20,3 +20,13 @@ Hosting: Vercel, automatically deployed from `main`.
 
 ## Program ownership
 Michigan Data & AI Community is a volunteer-led initiative, not a separately incorporated 501(c)(3). Day of Data Detroit uses the SQL Saturday event framework.
+
+## Gallery privacy — current policy
+
+Photo galleries require visitor authentication and Mou's approval. Public pages retain written event recaps, recordings, promotional flyers and the founder's existing portrait. Event photography must never be republished in a public page, social-preview tag, static asset directory, client manifest, or GitHub API fallback.
+
+The current containment build is `npm run build`, with `dist/` as the only publish directory. It uses a small public-asset allowlist and excludes all photographs listed in `private-gallery-inventory.json`, including unused or duplicate legacy files. Newly added binary assets are not public automatically. The inventory and source photographs are migration input, not public output.
+
+The gallery landing currently directs visitors to contact Mou. It does not claim that account registration or approval controls are active. Authentication must be wired and tested before the photographs are served again. Do not add a client-only gate or public image URLs behind a login screen.
+
+Source bytes remain in this repository for a safe private-storage migration. This build does not revoke access to public Git history, external copies, or earlier Vercel deployments. Those require separate remediation before the gallery can be described as fully protected.

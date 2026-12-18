@@ -17,3 +17,12 @@
 - Added the new 25-minute focused review with its original 1280×720 YouTube thumbnail, without alteration. Labeled the existing https://youtu.be/UdCRNSPIzc8 recording as the more detailed 38:19 explanation.
 - Separated the December 6 publication date from the December 14 Genie community presentation date. The recording is described as prepared for that presentation, not as a replay of an event that has already happened.
 - Preserved existing recordings, links, layout and images. Source validation checks both video IDs, distinct durations, unique section IDs, valid links and the unchanged thumbnail. Preview and production verification are recorded in the associated pull request and task receipt.
+
+## 2026-12-18 — Prepare gallery privacy containment
+
+- User confirmed that photo galleries alone should require approval; public event information, writing, recordings and contact pages remain available.
+- Removed protected event photographs and direct originals from the home page, event recap galleries and other public pages that reused them. Removed the same photos from social-preview metadata.
+- Added a private gallery landing and kept written event recaps public.
+- Added an allowlisted static build with `dist/` as public output. All 50 gallery/event photo files, including unused legacy variants, remain in source for safe migration but are excluded from that output. The four public image assets are the founder portrait and three promotional/sponsor flyers.
+- Updated maintenance instructions to prevent automatic republication of private photographs.
+- This is containment only: managed account authentication, owner approval/revocation, private storage migration and historical-public-copy remediation are pending. Deployment and production validation are performed separately by the primary agent.

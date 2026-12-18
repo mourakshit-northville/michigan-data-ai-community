@@ -1,0 +1,776 @@
+{
+  "version": 1,
+  "scope": "Community event and gallery photographs only. Public founder portrait, promotional flyers and public recording thumbnails remain public.",
+  "notice": "This inventory is private build input and must never be copied into dist. Source photo bytes are retained for migration; repository history is not made private by this build.",
+  "publicAssetAllowlist": [
+    "assets/real/mou-rakshit-portrait.jpg",
+    "assets/databricks-detroit-flyer.webp",
+    "assets/day-of-data-detroit-flyer.webp",
+    "assets/day-of-data-sponsors.webp"
+  ],
+  "protectedPhotos": [
+    {
+      "path": "assets/events/2025-mcaps-training/mcaps-training-2025.jpg",
+      "bytes": 697856,
+      "sha256": "a383aab8caf2111d1e66407c5401bdef1805c31cce43cc5ca176c8baab170f9a",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Mou Rakshit at the Unlocking Data Management and AI Workshop, Microsoft MCAPS Training, 2025",
+          "caption": "Microsoft MCAPS Training · 2025",
+          "section": "mcaps-training-2025",
+          "sectionTitle": "Unlocking Data Management and AI Workshop"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-04-09-great-lakes-summit/great-lakes-summit-2026-group.jpg",
+      "bytes": 231684,
+      "sha256": "bf04765b690910a9ab87ef7fcc74ef36522039c07f64ac47466172cf038f258c",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Mou Rakshit with attendees at her Microsoft Fabric Real-Time Intelligence session in Troy, Michigan, April 9, 2026",
+          "caption": "Mou Rakshit with attendees at her Microsoft Fabric Real-Time Intelligence session · Great Lakes Data, AI & Analytics Summit · April 9, 2026",
+          "section": "great-lakes-summit-2026",
+          "sectionTitle": "Great Lakes Data, AI & Analytics Summit"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-09-10-databricks-detroit/audience.webp",
+      "bytes": 15009,
+      "sha256": "4756a349c077b75c6ed0263c7e5b98c739b00199303389871056499ff4520c43",
+      "references": []
+    },
+    {
+      "path": "assets/events/2026-09-10-databricks-detroit/community-selfie.webp",
+      "bytes": 15009,
+      "sha256": "736763f49498a125cfce6b9f3fb6b55e9185934a3d8f992a7176bfcecb9cca8c",
+      "references": []
+    },
+    {
+      "path": "assets/events/2026-09-10-databricks-detroit/group-networking.webp",
+      "bytes": 6594,
+      "sha256": "be8c8e320755cea49d966086a48b0a67e87c7ec1664bfedc38d23b2cf24687ea",
+      "references": []
+    },
+    {
+      "path": "assets/events/2026-09-10-databricks-detroit/wide-community.webp",
+      "bytes": 15008,
+      "sha256": "fa3682c3b932e89b5d550ce5e1adfb588ca4f8576ed07f5eb5c2312215bd880d",
+      "references": []
+    },
+    {
+      "path": "assets/events/2026-09-12-day-of-data-detroit/audience-wide.jpg",
+      "bytes": 14999,
+      "sha256": "1170b2e92df321d506f49c9c75ce42a8d8bebf55021c075e6ec03427c1f52ac8",
+      "references": []
+    },
+    {
+      "path": "assets/events/2026-09-12-day-of-data-detroit/community-group.jpg",
+      "bytes": 14565,
+      "sha256": "41530d09cda125444a0589e8307e9be325a76c75dc82afd91a34cfd59ca65e83",
+      "references": []
+    },
+    {
+      "path": "assets/events/2026-09-12-day-of-data-detroit/genie-mou-speaking.jpg",
+      "bytes": 13972,
+      "sha256": "2b10fb4f88108b612f15cba4c60dbcc7fa16d61ab45b1664e6ac04f599525019",
+      "references": []
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8372.webp",
+      "bytes": 144544,
+      "sha256": "17f3877191b43b624f6ec4bbb36ddf49a15da68e41c3fcfc9aa19329e2b2d01a",
+      "references": [
+        {
+          "page": "impact.html",
+          "alt": "Southfield live Databricks demonstration",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "Southfield Databricks meetup"
+        },
+        {
+          "page": "index.html",
+          "alt": "Southeast Michigan Data + AI in Michigan",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "One community.Many rooms."
+        },
+        {
+          "page": "index.html",
+          "alt": "Mou Rakshit presenting a live Databricks Genie demonstration in Southfield",
+          "caption": "Southfield Databricks session · October 2026",
+          "section": null,
+          "sectionTitle": "This is what showing up looks like."
+        },
+        {
+          "page": "past-events.html",
+          "alt": "Mou demonstrating Databricks to a local group in Southfield",
+          "caption": "Live Databricks Genie demonstration",
+          "section": null,
+          "sectionTitle": "Building AI Agents with Azure Databricks"
+        },
+        {
+          "page": "programs.html",
+          "alt": "Community members attending a real Southfield AI and Databricks technical session",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "Southeast Michigan Data + AI"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8373.webp",
+      "bytes": 161514,
+      "sha256": "b19559c0231a76d1bab72575bc8145c4f2e1bea726863ac9856ce07fc69c9c03",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Southfield original meetup photo with attendees",
+          "caption": "Southfield attendees",
+          "section": null,
+          "sectionTitle": "Building AI Agents with Azure Databricks"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8377.webp",
+      "bytes": 211858,
+      "sha256": "4576b472039e989c8465105248e1da3cd98d9fc201a315e66cbc079a0b1b8cfa",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Southfield Databricks meetup original scene",
+          "caption": "Community technical session",
+          "section": null,
+          "sectionTitle": "Building AI Agents with Azure Databricks"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8378.webp",
+      "bytes": 192214,
+      "sha256": "0f6cd5adba4b7841806eb4aa081ef931af02beb9cd99a64c6e01b3f48d685531",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Southfield event photo of a presentation",
+          "caption": "Technical demonstration",
+          "section": null,
+          "sectionTitle": "Building AI Agents with Azure Databricks"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8383.webp",
+      "bytes": 259264,
+      "sha256": "791512e9703603867faf1ccee0ed085f7005e20d807182f6d58aeec5008ae1e9",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Southfield group photograph from Databricks meetup",
+          "caption": "Meetup discussion",
+          "section": null,
+          "sectionTitle": "Building AI Agents with Azure Databricks"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8387.webp",
+      "bytes": 192462,
+      "sha256": "df2de6a77a9ca5fc9f4038d3a2c5c93653be51040039ce2f29d82618fe235cdb",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Southfield original community photograph",
+          "caption": "Community participation",
+          "section": null,
+          "sectionTitle": "Building AI Agents with Azure Databricks"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-conference-backdrop.webp",
+      "bytes": 141336,
+      "sha256": "98e25e8309b8800a3d47d6362c3aee648c8ebb02e8cf55f1b5b395db0a709a1a",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "MITechCon conference photo wall at MITechCon 2026, Oakland University",
+          "caption": "MITechCon conference photo wall",
+          "section": null,
+          "sectionTitle": "MITechCon 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-conference-portrait.webp",
+      "bytes": 57336,
+      "sha256": "604726597c7d3161c49062076a3e597edc9c14070767a36b8362038d98df63c9",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Speaker portrait at MITechCon at MITechCon 2026, Oakland University",
+          "caption": "Speaker portrait at MITechCon",
+          "section": null,
+          "sectionTitle": "MITechCon 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-discussion.webp",
+      "bytes": 59126,
+      "sha256": "d6fe187c1fe5c2a8d62119c08f6813489c599943e9a5a5b9ec8d72b025d49fb5",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Discussing Genie insights at MITechCon 2026, Oakland University",
+          "caption": "Discussing Genie insights",
+          "section": null,
+          "sectionTitle": "MITechCon 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-genie-demo.webp",
+      "bytes": 54470,
+      "sha256": "34b63367d031c972aa320a520e3b473628b4512f639f3f0219a0a8f3acbdc7b1",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Live Databricks Genie demonstration at MITechCon 2026, Oakland University",
+          "caption": "Live Databricks Genie demonstration",
+          "section": null,
+          "sectionTitle": "MITechCon 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-group-photo.webp",
+      "bytes": 56678,
+      "sha256": "3cca48389ac934077e339c61c9b8f5506c5cca51a26abd829738b160f33a3d92",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "With colleagues after a technical session at MITechCon 2026, Oakland University",
+          "caption": "With colleagues after a technical session",
+          "section": null,
+          "sectionTitle": "MITechCon 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-platform-architecture.webp",
+      "bytes": 14102,
+      "sha256": "85b045b6235a04e1048a1e6ad9a36cec63d70b88517c487ebe7b71d9bf013e24",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Explaining a data-platform architecture at MITechCon 2026, Oakland University",
+          "caption": "Explaining a data-platform architecture",
+          "section": null,
+          "sectionTitle": "MITechCon 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-podium-demo.webp",
+      "bytes": 110638,
+      "sha256": "d131d631a0bc3f5883673a3b42196a6cc7694d6d4d7b71a20c61c0e7c6e5a414",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Speaking at the podium at MITechCon 2026, Oakland University",
+          "caption": "Speaking at the podium",
+          "section": null,
+          "sectionTitle": "MITechCon 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-session-stage.webp",
+      "bytes": 79580,
+      "sha256": "6cbbbbc79397e7eeb02c0fb202c001629e07795a5de29f6162a6f5056330f673",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Microsoft Fabric technical presentation at MITechCon 2026, Oakland University",
+          "caption": "Microsoft Fabric technical presentation",
+          "section": null,
+          "sectionTitle": "MITechCon 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-speaking-podium.webp",
+      "bytes": 102478,
+      "sha256": "11a8a9d35a83464326dcfe2aeb59d5b6f4fb495540dc88db8e04658adea11d11",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "At the Oakland University lectern at MITechCon 2026, Oakland University",
+          "caption": "At the Oakland University lectern",
+          "section": null,
+          "sectionTitle": "MITechCon 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-07-trine/trine-2026-11-07-classroom.jpeg",
+      "bytes": 859894,
+      "sha256": "f76933e2442ba24014ac3a97de374d29c904bb39bfaf6c68a1dabbe724cd1bf0",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Group case-study activities during the Data Mining and Data Visualization class at Trine University, November 7, 2026",
+          "caption": "Group case-study activities during the Data Mining and Data Visualization class",
+          "section": "trine-november-2026",
+          "sectionTitle": "Data Mining and Data Visualization"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-07-trine/trine-2026-11-07-group.jpeg",
+      "bytes": 840188,
+      "sha256": "15d6c3db8e4ff1bc4a27b11b97ca43a9d45088991d0327537ba0c9e255d2e9d1",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Mou Rakshit with students after the in-person class at Trine University, November 7, 2026",
+          "caption": "Mou Rakshit with students after the in-person class",
+          "section": "trine-november-2026",
+          "sectionTitle": "Data Mining and Data Visualization"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8561.jpeg",
+      "bytes": 601710,
+      "sha256": "f6eda122324336f6424da4928cdfe32a03741f3d5a9e3dd208bf050686034abe",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Conversational Search, Governed Data Discovery, and Quality Research",
+          "caption": "Conversational Search, Governed Data Discovery, and Quality Research",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8562.jpeg",
+      "bytes": 601549,
+      "sha256": "2f3b415588c0066825c6d37fbf915185f9821e2db9af2f41e5b13e82a2e320ac",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Conference presentation at Enterprise Search & Discovery 2026",
+          "caption": "Conference presentation at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8563.jpeg",
+      "bytes": 655803,
+      "sha256": "d830f27166550d7e35f9e902d268a32dbad11e942bf04f9274dd1d52fa4f8612",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Conference presentation at Enterprise Search & Discovery 2026",
+          "caption": "Conference presentation at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8564.jpeg",
+      "bytes": 527035,
+      "sha256": "1baff11b3cd90e5fd59d54e35a3296b7bb65a731baa8d047517acc6bc2cfd5da",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Working through an example of evidence-backed answers",
+          "caption": "Working through an example of evidence-backed answers",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8565.jpeg",
+      "bytes": 466428,
+      "sha256": "ecb6ba453a98b94300d2e8f3ec9114dc2cbc6d000ba3db9663687486a3caf906",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Conference presentation at Enterprise Search & Discovery 2026",
+          "caption": "Conference presentation at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8566.jpeg",
+      "bytes": 491840,
+      "sha256": "e9124f933986374cd2c8bb1eee83eba8f9ec6431aeb7ec8dfd8a844741aa836f",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Mou Rakshit presenting at Enterprise Search & Discovery 2026",
+          "caption": "Mou Rakshit presenting at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8568.jpeg",
+      "bytes": 658461,
+      "sha256": "d8895df1ff521a5665e239087d1c94c8fbdf472508eb5e66dad4016e62ed16aa",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Conference presentation at Enterprise Search & Discovery 2026",
+          "caption": "Conference presentation at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8569.jpeg",
+      "bytes": 601313,
+      "sha256": "1d08a3ba6f8ea6a25e2b0a502d51b95ec7698c5c120aa102bc611e1ba0821cb0",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Conference presentation at Enterprise Search & Discovery 2026",
+          "caption": "Conference presentation at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8570.jpeg",
+      "bytes": 634915,
+      "sha256": "3f170215fa39fe0eba86ece8a7a62228425d262232d8767d3de0a8a0282ef2d0",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Conference presentation at Enterprise Search & Discovery 2026",
+          "caption": "Conference presentation at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8571.jpeg",
+      "bytes": 661782,
+      "sha256": "d54c639e46c19a045f889aef4a52c406695ed745d607a5a31ac48aa8cfb51d43",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Mou Rakshit and Jonathan Thill during the shared session",
+          "caption": "Mou Rakshit and Jonathan Thill during the shared session",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8573.jpeg",
+      "bytes": 641098,
+      "sha256": "240ce312038a6bfa8652bce58113a0551de3998f0fae2762d2153466a6b1df31",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Conference presentation at Enterprise Search & Discovery 2026",
+          "caption": "Conference presentation at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8574.jpeg",
+      "bytes": 643577,
+      "sha256": "31d9a304ce39636b7731175374674fff16f80f0dfc7a6b7555d1b6d36ee944b0",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "After the session at Enterprise Search & Discovery 2026",
+          "caption": "After the session at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8576.jpeg",
+      "bytes": 755657,
+      "sha256": "c653052e121489cb68518f36d0a98b6d743e5094556ff25d0f3bd48008f6b5e8",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Enterprise Search & Discovery 2026 conference program",
+          "caption": "Enterprise Search & Discovery 2026 conference program",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/IMG_8577.jpeg",
+      "bytes": 653794,
+      "sha256": "babff7f2120a7f249d79d60d4b9ff80e84af4212d53dda9be745adcbae1d3c9e",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Entrance to Salon D at Enterprise Search & Discovery 2026",
+          "caption": "Entrance to Salon D at Enterprise Search & Discovery 2026",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/2026-11-17-enterprise-search-discovery/enterprise-search-discovery-2026-speaker-badge.jpg",
+      "bytes": 703187,
+      "sha256": "546e0d3cf91ff61aba1137eb7d2acde9aa39f3ff3019ae3db576591e1ffca749",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Mou Rakshit’s Enterprise Search & Discovery 2026 speaker badge",
+          "caption": "Mou Rakshit’s Enterprise Search & Discovery 2026 speaker badge",
+          "section": "enterprise-search-discovery-2026",
+          "sectionTitle": "Enterprise Search & Discovery 2026"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/community-learning/group-training-session.webp",
+      "bytes": 522002,
+      "sha256": "f0917539fe7a246743aa8320c6d3d5621d25e870777c03493b1e778799eccab6",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Mou Rakshit and a group of participants seated around a conference table with laptops at a past learning event",
+          "caption": "A group moment from a past learning event.",
+          "section": "community-training-group-photo",
+          "sectionTitle": "Learning together"
+        }
+      ]
+    },
+    {
+      "path": "assets/events/databricks-user-group/databricks-user-group-teams.webp",
+      "bytes": 173844,
+      "sha256": "b5985a5754afc056fe2b70424d0c26b7258d775c280d263359abe1a48a3fea73",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Microsoft Teams screenshot of a Databricks Detroit Southeast Michigan User Group meeting with Mou Rakshit and participants joining in person and online",
+          "caption": "Databricks Detroit Southeast Michigan User Group meeting on Microsoft Teams.",
+          "section": "databricks-user-group-teams",
+          "sectionTitle": "Connecting in person and online"
+        }
+      ]
+    },
+    {
+      "path": "assets/real/detroit-2026-01-full-room.jpg",
+      "bytes": 254147,
+      "sha256": "abf1ddcccd448a6e0cdd88c5edea6547e9aa0a121f4c5b4c2a6de163d57c4541",
+      "references": [
+        {
+          "page": "events.html",
+          "alt": "Audience at the Day of Data Detroit technical event",
+          "caption": "Day of Data Detroit · September 2026",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit 2026"
+        },
+        {
+          "page": "impact.html",
+          "alt": "Day of Data Detroit classroom during the September event",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit"
+        },
+        {
+          "page": "index.html",
+          "alt": "Attendees listening at a technical session during Day of Data Detroit in September 2026",
+          "caption": "",
+          "section": null,
+          "sectionTitle": null
+        },
+        {
+          "page": "past-events.html",
+          "alt": "Wide classroom photo during the Day of Data Detroit technical session",
+          "caption": "Full-room technical session",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit"
+        },
+        {
+          "page": "programs.html",
+          "alt": "Full audience at Day of Data Detroit 2026",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit"
+        }
+      ]
+    },
+    {
+      "path": "assets/real/detroit-2026-02-technical-demo.jpg",
+      "bytes": 226654,
+      "sha256": "7022c59f80b90bce926e0b677d763fb0b800e98cd360588c2cfb2f694944fcdc",
+      "references": [
+        {
+          "page": "about.html",
+          "alt": "People taking part in an authentic Michigan technical learning session",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "Make technical learning accessible in Michigan."
+        },
+        {
+          "page": "index.html",
+          "alt": "Day of Data Detroit in Michigan",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "One community.Many rooms."
+        },
+        {
+          "page": "index.html",
+          "alt": "A full room of attendees during a real technical demonstration",
+          "caption": "Day of Data Detroit · September 12, 2026",
+          "section": null,
+          "sectionTitle": "This is what showing up looks like."
+        },
+        {
+          "page": "past-events.html",
+          "alt": "Wide audience following a live technical demo at Day of Data Detroit",
+          "caption": "Audience following a live demo",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit"
+        }
+      ]
+    },
+    {
+      "path": "assets/real/detroit-2026-03-mou-databricks.jpg",
+      "bytes": 186735,
+      "sha256": "f5fd5e414719515ffd4133ad745536ca3b51728e71583ce0ad0533c374140f1d",
+      "references": [
+        {
+          "page": "databricks.html",
+          "alt": "Authentic photograph of a Databricks presentation to Day of Data Detroit attendees",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "Learn with people building on Databricks."
+        },
+        {
+          "page": "index.html",
+          "alt": "Detroit Databricks in Michigan",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "One community.Many rooms."
+        },
+        {
+          "page": "past-events.html",
+          "alt": "Mou Rakshit teaching a Databricks presentation at Day of Data Detroit",
+          "caption": "Databricks presentation",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit"
+        },
+        {
+          "page": "programs.html",
+          "alt": "Mou presenting practical Databricks concepts to attendees",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "Detroit Databricks User Group"
+        }
+      ]
+    },
+    {
+      "path": "assets/real/detroit-2026-04-speaker.jpg",
+      "bytes": 229331,
+      "sha256": "e84856d18c722ed7b0a1b8f01695c03ded6c0cd3723cdfe8993a1fe3a182d477",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Another speaker presenting during Day of Data Detroit",
+          "caption": "Technical speaker session",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit"
+        },
+        {
+          "page": "speakers.html",
+          "alt": "A technical speaker at Day of Data Detroit",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "Practical beats polished."
+        }
+      ]
+    },
+    {
+      "path": "assets/real/detroit-2026-05-group.jpg",
+      "bytes": 192552,
+      "sha256": "07e7add5e67a6edc8bb8d2ea2ea511318f490aec2d47068697572a43c4ceaa01",
+      "references": [
+        {
+          "page": "events.html",
+          "alt": "Community attendees after a technical session",
+          "caption": "Attendees and community organizers",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit 2026"
+        },
+        {
+          "page": "past-events.html",
+          "alt": "Mou with community attendees",
+          "caption": "Community attendees",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit"
+        },
+        {
+          "page": "support.html",
+          "alt": "Real attendees and speakers at a Day of Data Detroit event",
+          "caption": "",
+          "section": null,
+          "sectionTitle": "A regional home for people who want to learn."
+        }
+      ]
+    },
+    {
+      "path": "assets/real/detroit-2026-06-networking.jpg",
+      "bytes": 190489,
+      "sha256": "305843d01d0655ce338682ee09126d20dd9f4d038d2a5b0dce9f43c4ddfb5d77",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Day of Data Detroit attendees networking",
+          "caption": "Community networking",
+          "section": null,
+          "sectionTitle": "Day of Data Detroit"
+        }
+      ]
+    },
+    {
+      "path": "assets/real/td_class.jpg",
+      "bytes": 672725,
+      "sha256": "542a2e2622cdb787862acf00307c000d22f5eb6255efa383fb6fc2c82f8dae75",
+      "references": [
+        {
+          "page": "past-events.html",
+          "alt": "Group selfie after a technical learning session",
+          "caption": "",
+          "section": "community-learning-photo",
+          "sectionTitle": "A group moment from a technical learning session"
+        }
+      ]
+    }
+  ]
+}

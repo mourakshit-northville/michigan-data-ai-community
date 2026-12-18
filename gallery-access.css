@@ -1,0 +1,13 @@
+/* Public pages keep their community design without displaying private photographs. */
+.community-word-panel{padding:46px;border-radius:28px;background:var(--pine,#123b35);color:#fff;box-shadow:0 18px 48px #123b3517}
+.community-word-panel .kicker{color:var(--lime,#dceea9)}
+.community-word-panel strong{display:block;font-size:clamp(48px,6vw,86px);line-height:1.03;letter-spacing:-.045em;margin:24px 0}
+.community-word-panel p{font-size:20px;color:#e5eee8;margin-bottom:0}
+.program-label{min-height:150px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;background:var(--pine,#123b35);color:#fff}
+.program-label span{font-size:13px;letter-spacing:.15em;color:var(--lime,#dceea9)}
+.program-label strong{font-size:30px;letter-spacing:-.02em}
+.gallery-access-note{padding:28px 0;border-top:1px solid #ffffff40;border-bottom:1px solid #ffffff40}
+.gallery-access-note h3{font-size:26px;margin:0 0 10px}
+.gallery-access-note p{max-width:650px}
+.text-only-layout{grid-template-columns:minmax(0,1fr)!important;max-width:900px}
+@media(max-width:600px){.community-word-panel{padding:30px}.community-word-panel strong{font-size:60px}.program-label{min-height:120px}}
