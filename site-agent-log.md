@@ -31,3 +31,13 @@
 ## 2026-12-18 — Restore public gallery access for MVP review
 
 Mou asked to reopen photos on both websites for Databricks MVP review through January 15, 2027. Restore the original public event photographs, recaps and image links. Private account and storage work is suspended. The gallery.html link also returns visitors to the public photos and recaps page.
+
+
+## 2026-12-19 — Add the Fabric User Group Tampa kickoff recording
+
+- Mou supplied https://www.youtube.com/watch?v=oiIWcD2evCE and confirmed that she presented at this user group session.
+- Added the recording as the newest entry on `recordings.html` and in the recorded-learning section of `resources.html`, with the original YouTube thumbnail and a link to the full video.
+- Verified YouTube metadata: title “Fabric User Group Tampa - Kick Off,” channel Data Tech Florida, duration 1:01:37. The live start timestamp was December 19, 2026 at 00:01:37 UTC, which is December 18, 2026 in Eastern time. The description identifies the launch of Microsoft Fabric User Group Tampa by Avanade.
+- Used the event title without inventing a session subtitle or technical agenda. Playback opens at the beginning; no unverified speaker handoff timestamp is added.
+- Repaired adjacent malformed anchor markup in the existing December 14 Genie recording entry on `resources.html`, retaining both that recording and the first Context, Security & Metric Views recording.
+- Preserved all existing recordings, event photos, gallery access and site styling. Source validation checks unique card IDs, video links, image attributes and the neighboring Genie links. Publication and live verification are handled by the parent task.
