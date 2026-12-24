@@ -41,3 +41,11 @@ Mou asked to reopen photos on both websites for Databricks MVP review through Ja
 - Used the event title without inventing a session subtitle or technical agenda. Playback opens at the beginning; no unverified speaker handoff timestamp is added.
 - Repaired adjacent malformed anchor markup in the existing December 14 Genie recording entry on `resources.html`, retaining both that recording and the first Context, Security & Metric Views recording.
 - Preserved all existing recordings, event photos, gallery access and site styling. Source validation checks unique card IDs, video links, image attributes and the neighboring Genie links. Publication and live verification are handled by the parent task.
+
+
+## 2026-12-24 — Prepare December 21 recording publication
+
+- Continued the existing December 21 recording update in the open pull request, preserving prior recordings, photographs and gallery access.
+- Used a neutral event description and dated roadmap context. Removed the new video's automatic thumbnail/player from website cards, retaining a direct YouTube watch link, because the current remote thumbnail shows a roadmap slide.
+- The initial previews returned HTTP 200 and included the new recording and the previous Tampa kickoff recording. This revision keeps the website entry text-only; no presentation file is attached or uploaded.
+- Exact recording confirmation and final production publication are tracked separately. This preparation entry does not claim the pull request has merged or the site has been published.
