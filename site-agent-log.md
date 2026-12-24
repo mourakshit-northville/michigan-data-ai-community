@@ -49,3 +49,12 @@ Mou asked to reopen photos on both websites for Databricks MVP review through Ja
 - Used a neutral event description and dated roadmap context. Removed the new video's automatic thumbnail/player from website cards, retaining a direct YouTube watch link, because the current remote thumbnail shows a roadmap slide.
 - The initial previews returned HTTP 200 and included the new recording and the previous Tampa kickoff recording. This revision keeps the website entry text-only; no presentation file is attached or uploaded.
 - Exact recording confirmation and final production publication are tracked separately. This preparation entry does not claim the pull request has merged or the site has been published.
+
+
+## 2026-12-24 — December 21 recording published
+
+- Mou's current request explicitly approved adding the latest recording to both websites, superseding the earlier hold. Published the prepared text-only recording entry without uploading slides, changing YouTube visibility or changing the YouTube thumbnail.
+- Recording: https://www.youtube.com/watch?v=lQjbIFR2gBs . The authenticated watch page showed the video as Unlisted, with a duration of 54:00.
+- Merged PR #32 as `ee6388ce5a4637beda674467f68725dbbf57dc3b`. Vercel production deployment `dpl_4fvQeTkHXauyuFu4qDRchGPH2Tj5` reached READY.
+- Verified https://michigandataai.org/recordings.html and https://michigandataai.org/resources.html returned HTTP 200 and showed the December 21 entry. Direct watch links resolve to the approved video ID. The new entry has no remote YouTube thumbnail or automatic embedded player; prior recordings remain present.
+- No presentation file or new image was published. Existing photographs and gallery access remain unchanged.
